@@ -1,14 +1,14 @@
 ---
-title: Terms of Use — Awarely
+title: Terms of Use — Sid Apps
 ---
 
-# Terms of Use — Awarely
+# Terms of Use — Sid Apps
 
 **Effective date:** 2 July 2026
-**Last updated:** 2 July 2026
-**Applies to:** Awarely for Android (package `com.sdai.news`).
+**Last updated:** 5 September 2026
+**Applies to:** Sid Apps for Android (package `com.sdai.news`).
 
-By installing, opening, or using Awarely (the "App") you agree to these Terms. If you do not agree, please uninstall and do not use it.
+By installing, opening, or using Sid Apps (the "App") you agree to these Terms. If you do not agree, please uninstall and do not use it.
 
 ---
 
@@ -17,7 +17,7 @@ By installing, opening, or using Awarely (the "App") you agree to these Terms. I
 | | |
 |---|---|
 | **Publisher** | Sudhir D, independent individual developer, India |
-| **App** | Awarely, Android package `com.sdai.news` |
+| **App** | Sid Apps, Android package `com.sdai.news` |
 | **Nature** | Free, non-commercial — no advertising, no in-app purchases, no monetisation |
 | **Contact** | lamarulife@gmail.com |
 
@@ -31,7 +31,7 @@ You must be at least 13 years old, and the App is **recommended for ages 16+** b
 
 ## 3. What the App is — and is not
 
-Awarely has two parts: a **news aggregator** and **Scan to Know**, a product-safety scanner.
+Sid Apps has two parts: a **news aggregator** and **Scan to Know**, a product-safety scanner.
 
 The **news feed** fetches publicly available headlines, summaries, images, links, and public video-news listings from third-party publishers and presents them in a swipeable feed (World / national / regional / video / positive news).
 
@@ -87,3 +87,33 @@ The App links to third-party publishers and YouTube. Those services are not oper
 ## 9. Contact
 
 **Email:** lamarulife@gmail.com · **Project home:** https://github.com/lamarulife-ai
+
+---
+
+## Chat via Bluetooth
+
+Chat via Bluetooth is provided for casual, personal use with people nearby. It
+is not intended for confidential, commercial, emergency or safety-critical
+communication.
+
+1. **Text only.** Messages are text and emoji. Photos, audio and files cannot
+   be sent or received.
+2. **No server.** Nothing is uploaded. Messages travel directly between the
+   phones in the room over Bluetooth, and a room's history is stored only on
+   those devices. There is no backup and no way to recover it.
+3. **The host can read the room.** The person hosting relays every message, so
+   their device processes what passes through it. Join only rooms hosted by
+   someone you trust.
+4. **Your content, your responsibility.** You are responsible for what you send
+   and for anything you receive. Talk decently: no bad language, insults or
+   harassment, and nothing unlawful.
+5. **Moderation tools.** You can block and report anyone from the Members list.
+   Blocking takes effect immediately; as host, a blocked device cannot rejoin.
+6. **Limitation of liability.** Sid Apps and its developers do not review,
+   moderate, back up or recover any message shared over this local connection,
+   and accept no responsibility or liability for user-generated content or for
+   any loss of data arising from its use.
+
+You are asked to accept these chat terms once, in-app, before the feature can
+be used. The acceptance is recorded on your device and can be reviewed at any
+time under **Rules** on the chat home screen, or **Settings → Chat disclaimer**.

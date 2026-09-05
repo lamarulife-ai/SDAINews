@@ -1,8 +1,8 @@
 ---
-title: Awarely — Smart News & Product Safety
+title: Sid Apps — Smart News & Product Safety
 ---
 
-# Awarely
+# Sid Apps
 
 **Be aware. Stay informed.** — a free, ad-free, privacy-first Android app that
 pairs a clean world-news feed with an instant product-safety scanner.
@@ -14,7 +14,7 @@ pairs a clean world-news feed with an instant product-safety scanner.
 
 ---
 
-## What Awarely does
+## What Sid Apps does
 
 ### 📰 News
 A swipeable feed of **World, national, and regional** headlines plus **video news**,
